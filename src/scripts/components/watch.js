@@ -1082,7 +1082,6 @@ function modal(info, recommendationImages) {
     if (info.image) cast.append(image);
     cast.append(text);
     cast.addEventListener("click", function () {
-      window.open(info.url);
     });
 
     castCards.append(cast);
@@ -1173,7 +1172,6 @@ function modal(info, recommendationImages) {
     if (info.image) crew.append(image);
     crew.append(text);
     crew.addEventListener("click", function () {
-      window.open(info.url);
     });
 
     crewCards.append(crew);
@@ -1309,7 +1307,6 @@ function modal(info, recommendationImages) {
     review.append(title);
     review.append(content);
     review.addEventListener("click", function () {
-      window.open(info.url);
     });
 
     reviewCards.append(review);
